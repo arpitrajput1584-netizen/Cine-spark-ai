@@ -1,0 +1,6 @@
+{
+  "name": "CineSparkAI",
+  "description": "CineSparkAI – All-in-One AI Video, Photo & Movie Creation Studio (https://cinesparkai.com)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

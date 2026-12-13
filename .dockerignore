@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+.build-outputs/
+node_modules/
+.env
+debug.keystore
+debug.keystore.base64
+*.aab
+.git/
+captures/
+.idea/

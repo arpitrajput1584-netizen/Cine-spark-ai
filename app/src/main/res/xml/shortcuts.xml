@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_ai_video"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_video"
+        android:shortcutShortLabel="@string/shortcut_video_short"
+        android:shortcutLongLabel="@string/shortcut_video_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.cinespark.xkqz"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="cinespark_route" android:value="video_studio" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_ai_image"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_image"
+        android:shortcutShortLabel="@string/shortcut_image_short"
+        android:shortcutLongLabel="@string/shortcut_image_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.cinespark.xkqz"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="cinespark_route" android:value="photo_studio" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_dashboard"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_dashboard"
+        android:shortcutShortLabel="@string/shortcut_dashboard_short"
+        android:shortcutLongLabel="@string/shortcut_dashboard_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.cinespark.xkqz"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="cinespark_route" android:value="projects" />
+        </intent>
+    </shortcut>
+</shortcuts>

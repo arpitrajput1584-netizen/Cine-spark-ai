@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CineSparkAI</string>
+    <string name="app_short_name">CineSpark</string>
+    <string name="splash_tagline">Futuristic AI Video, Photo &amp; Movie Studio</string>
+    <string name="splash_loading">Initializing creative engines…</string>
+    <string name="shortcut_video_short">AI Video</string>
+    <string name="shortcut_video_long">AI Video Generator</string>
+    <string name="shortcut_image_short">AI Image</string>
+    <string name="shortcut_image_long">AI Image Generator</string>
+    <string name="shortcut_dashboard_short">Dashboard</string>
+    <string name="shortcut_dashboard_long">Creator Dashboard</string>
+</resources>

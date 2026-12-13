@@ -1,0 +1,62 @@
+{
+  "id": "/",
+  "name": "CineSparkAI",
+  "short_name": "CineSpark",
+  "description": "CineSparkAI – All-in-One AI Video, Photo & Movie Creation Studio",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "categories": ["photo", "video", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI Video Generator",
+      "short_name": "AI Video",
+      "description": "Open CineSparkAI Video Studio",
+      "url": "/?view=video_studio",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "AI Image Generator",
+      "short_name": "AI Image",
+      "description": "Open CineSparkAI Photo & Image Studio",
+      "url": "/?view=photo_studio",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Creator Dashboard",
+      "short_name": "Dashboard",
+      "description": "Open CineSparkAI Projects & Dashboard",
+      "url": "/?view=projects",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
